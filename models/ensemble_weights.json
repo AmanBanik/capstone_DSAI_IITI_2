@@ -1,0 +1,8 @@
+{
+  "Global_LightGBM_Optuna": 0.0604,
+  "Global_XGBoost_Optuna": 0.3853,
+  "Global_HistGB_Optuna": 0.0532,
+  "Global_Ridge_Panel": 0.0492,
+  "Local_Seasonal_ETS": 0.2353,
+  "SeasonalNaive_YoYDrift": 0.2166
+}

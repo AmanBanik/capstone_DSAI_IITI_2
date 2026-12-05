@@ -1,0 +1,16 @@
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments & IDE
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
